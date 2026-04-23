@@ -1,0 +1,106 @@
+Build a mobile application for eSports tournament management focused on games like Free Fire, BGMI, and Call of Duty Mobile.
+
+App Name: “BattleArena”
+
+Target Users:
+Mobile gamers in India who want to participate in paid and free tournaments.
+
+Core Features:
+
+1. Authentication:
+
+- Login via mobile number (OTP) and Google
+- User profile with Gamer ID (Free Fire ID, BGMI ID, COD ID)
+- Store user stats (matches played, wins, kills, earnings)
+
+2. Home Screen:
+
+- Display ongoing tournaments
+- Upcoming tournaments
+- Featured/high prize tournaments
+- Game filters (Free Fire, BGMI, COD)
+
+3. Tournament System:
+
+- Create tournament (Admin panel)
+- Tournament types: Solo, Duo, Squad
+- Entry fee system (₹10 to ₹1000)
+- Set prize pool and winning distribution
+- Auto-generate or manually upload Room ID and Password
+
+4. Join Tournament:
+
+- One-click join using wallet balance
+- Deduct entry fee automatically
+- Show confirmation screen
+
+5. Match Management:
+
+- Show Room ID & Password before match start time
+- Countdown timer
+- Upload result screenshot after match
+- Admin approval system OR automatic scoring based on inputs
+
+6. Wallet System:
+
+- Add money via UPI, Paytm, PhonePe
+- Deduct entry fees
+- Withdraw money system (manual approval initially)
+- Transaction history
+
+7. Leaderboard:
+
+- Global leaderboard
+- Weekly and monthly rankings
+- Points system based on kills + position
+
+8. Notifications:
+
+- Match reminders
+- Result announcements
+- Payment updates
+
+9. Admin Panel:
+
+- Create/edit tournaments
+- Approve results
+- Manage users
+- Manage withdrawals
+- Send notifications
+
+10. Referral System:
+
+- Unique referral code
+- Reward users for inviting friends
+
+11. Security:
+
+- Prevent duplicate accounts
+- Basic anti-cheat checks (manual verification)
+
+Design Requirements:
+
+- Dark gaming theme UI
+- Clean and modern interface
+- Fast loading and minimal lag
+
+Tech Stack Preference:
+
+- Frontend: Flutter
+- Backend: Firebase (Authentication, Firestore, Storage)
+- Payment Gateway: Razorpay
+
+Monetization:
+
+- Commission per match (5–20%)
+- Ads integration later
+
+Goal:
+Build an MVP (Minimum Viable Product) first, then scale with advanced features like live streaming, clan system, and automated scoring.
+
+Also generate:
+
+- Database schema
+- UI screen flow
+- API structure
+- Admin dashboard layout
